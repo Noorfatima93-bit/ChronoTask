@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ChronoTask - Think, plan, and track all in one place. Modern project management platform for teams.">
+  <title>ChronoTask — Think, plan, and track all in one place</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- NAVBAR                                                       -->
+  <!-- ============================================================ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__inner container">
+      <a href="#" class="navbar__logo" aria-label="ChronoTask Home">
+        <svg class="navbar__logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="url(#logoGradient)"/>
+          <path d="M16 8v8l6 3" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="8" stroke="white" stroke-width="2"/>
+          <defs>
+            <linearGradient id="logoGradient" x1="0" y1="0" x2="32" y2="32">
+              <stop stop-color="#3B82F6"/>
+              <stop offset="1" stop-color="#60A5FA"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="navbar__logo-text">ChronoTask</span>
+      </a>
+
+      <nav class="navbar__nav" id="navbarNav" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links">
+          <li><a href="#features" class="navbar__link">Features</a></li>
+          <li><a href="#solutions" class="navbar__link">Solutions</a></li>
+          <li><a href="#resources" class="navbar__link">Resources</a></li>
+          <li><a href="#pricing" class="navbar__link">Pricing</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#" class="navbar__signin">Sign In</a>
+        <a href="#" class="btn btn--primary btn--sm">Get Demo</a>
+        <button class="navbar__hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================ -->
+  <!-- HERO SECTION                                                 -->
+  <!-- ============================================================ -->
+  <section class="hero" id="hero" aria-label="Hero section">
+    <div class="container hero__container">
+
+      <!-- Floating decorative elements -->
+      <div class="hero__float hero__float--sticky" aria-hidden="true">
+        <div class="float-card float-card--sticky">
+          <div class="float-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15.5 3H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z"/>
+              <path d="M15 3v6h6"/>
+              <path d="M10 16h4"/>
+              <path d="M12 14v4"/>
+            </svg>
+          </div>
+          <div class="float-card__content">
+            <span class="float-card__label">Sticky Note</span>
+            <span class="float-card__desc">Quick ideas</span>
+          </div>
+          <div class="float-card__color"></div>
+        </div>
+      </div>
+
+      <div class="hero__float hero__float--tasks" aria-hidden="true">
+        <div class="float-card float-card--tasks">
+          <div class="float-card__header">
+            <span class="float-card__title">Today's Tasks</span>
+            <span class="float-card__badge">5</span>
+          </div>
+          <div class="float-card__list">
+            <div class="float-card__item">
+              <div class="float-card__checkbox"></div>
+              <span>Review design</span>
+            </div>
+            <div class="float-card__item">
+              <div class="float-card__checkbox"></div>
+              <span>Update roadmap</span>
+            </div>
+            <div class="float-card__item">
+              <div class="float-card__checkbox float-card__checkbox--checked"></div>
+              <span class="float-card__done">Team sync</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__float hero__float--app" aria-hidden="true">
+        <div class="float-card float-card--app">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <rect width="48" height="48" rx="12" fill="url(#appGradient)"/>
+            <path d="M24 12v24M12 24h24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="appGradient" x1="0" y1="0" x2="48" y2="48">
+                <stop stop-color="#3B82F6"/>
+                <stop offset="1" stop-color="#8B5CF6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero__float hero__float--reminder" aria-hidden="true">
+        <div class="float-card float-card--reminder">
+          <div class="float-card__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <div class="float-card__content">
+            <span class="float-card__label">Reminder</span>
+            <span class="float-card__desc">Standup at 10am</span>
+          </div>
+          <div class="float-card__time">10:00</div>
+        </div>
+      </div>
+
+      <div class="hero__float hero__float--integrations" aria-hidden="true">
+        <div class="float-card float-card--integrations">
+          <div class="float-card__header">
+            <span class="float-card__title">Integrations</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+          <div class="float-card__integrations-list">
+            <div class="float-card__integration">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#4285F4"><rect x="2" y="2" width="9" height="9" rx="2"/><rect x="13" y="2" width="9" height="9" rx="2"/><rect x="2" y="13" width="9" height="9" rx="2"/><rect x="13" y="13" width="9" height="9" rx="2"/></svg>
+              <span>Slack</span>
+            </div>
+            <div class="float-card__integration">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#34A853"><circle cx="12" cy="12" r="10"/></svg>
+              <span>Drive</span>
+            </div>
+            <div class="float-card__integration">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="#EA4335"><circle cx="12" cy="12" r="10"/></svg>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="hero__content">
+        <div class="hero__badge reveal">
+          <span class="hero__badge-dot"></span>
+          New — Real-time collaboration
+        </div>
+
+        <h1 class="hero__title reveal">
+          Think, plan, and track<br>
+          <span class="hero__title-gradient">all in one place</span>
+        </h1>
+
+        <p class="hero__subtitle reveal">
+          Efficiently manage your tasks and boost productivity.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#" class="btn btn--primary btn--lg btn--ripple">Get Free Demo</a>
+          <a href="#" class="btn btn--ghost btn--lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+            Watch Video
+          </a>
+        </div>
+
+        <div class="hero__stats reveal">
+          <div class="hero__stat">
+            <span class="hero__stat-number">10k+</span>
+            <span class="hero__stat-label">Active users</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">99.9%</span>
+            <span class="hero__stat-label">Uptime</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number">4.9★</span>
+            <span class="hero__stat-label">Rating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gradient Orbs -->
+    <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+    <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+    <div class="hero__orb hero__orb--3" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- SOLUTIONS SECTION                                            -->
+  <!-- ============================================================ -->
+  <section class="solutions" id="solutions" aria-label="Solutions section">
+    <div class="container">
+      <div class="solutions__header reveal">
+        <span class="badge">Solutions</span>
+        <h2 class="section__title">Solve your team's biggest challenges</h2>
+      </div>
+
+      <div class="solutions__grid">
+        <div class="solution-card reveal">
+          <div class="solution-card__icon solution-card__icon--blue">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="solution-card__title">Project Management</h3>
+          <p class="solution-card__desc">Organize tasks, set priorities, and track progress across all your projects with ease.</p>
+        </div>
+
+        <div class="solution-card reveal">
+          <div class="solution-card__icon solution-card__icon--purple">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="solution-card__title">Team Collaboration</h3>
+          <p class="solution-card__desc">Bring your team together with real-time updates, comments, and shared workspaces.</p>
+        </div>
+
+        <div class="solution-card reveal">
+          <div class="solution-card__icon solution-card__icon--green">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+          </div>
+          <h3 class="solution-card__title">Advanced Analytics</h3>
+          <p class="solution-card__desc">Get powerful insights with custom reports, burndown charts, and productivity metrics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- DASHBOARD SECTION                                            -->
+  <!-- ============================================================ -->
+  <section class="dashboard" id="features" aria-label="Dashboard preview section">
+    <div class="container">
+      <div class="dashboard__header reveal">
+        <span class="badge">Dashboard</span>
+        <h2 class="section__title">Everything you need at a glance</h2>
+      </div>
+
+      <div class="dashboard__mockup reveal">
+        <!-- Sidebar -->
+        <aside class="dashboard__sidebar" aria-label="Dashboard navigation">
+          <div class="sidebar__logo">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="url(#sidebarLogo)"/>
+              <path d="M16 8v8l6 3" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="16" cy="16" r="8" stroke="white" stroke-width="2"/>
+              <defs>
+                <linearGradient id="sidebarLogo" x1="0" y1="0" x2="32" y2="32">
+                  <stop stop-color="#3B82F6"/><stop offset="1" stop-color="#60A5FA"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span>ChronoTask</span>
+          </div>
+
+          <nav class="sidebar__nav" aria-label="Dashboard sidebar">
+            <a href="#" class="sidebar__link sidebar__link--active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+              <span>Home</span>
+            </a>
+            <a href="#" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 5-5"/><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/></svg>
+              <span>My Tasks</span>
+              <span class="sidebar__badge">12</span>
+            </a>
+            <a href="#" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>Inbox</span>
+              <span class="sidebar__badge sidebar__badge--orange">3</span>
+            </a>
+            <a href="#" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+              <span>Reporting</span>
+            </a>
+            <a href="#" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <span>Portfolios</span>
+            </a>
+            <a href="#" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20"/></svg>
+              <span>Goals</span>
+            </a>
+          </nav>
+
+          <div class="sidebar__divider"></div>
+
+          <div class="sidebar__settings">
+            <a href="#" class="sidebar__link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              <span>Settings</span>
+            </a>
+          </div>
+        </aside>
+
+        <!-- Dashboard Main Content -->
+        <div class="dashboard__main">
+          <!-- Top Bar -->
+          <div class="dashboard__topbar">
+            <div class="dashboard__greeting">
+              <h3>Good morning, Noor Fatima <span class="dashboard__wave">👋</span></h3>
+              <p>Here's your overview for today</p>
+            </div>
+
+            <div class="dashboard__actions">
+              <div class="dashboard__search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" placeholder="Search tasks..." aria-label="Search tasks">
+              </div>
+              <button class="dashboard__icon-btn" aria-label="Notifications">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                <span class="dashboard__notif-dot"></span>
+              </button>
+              <div class="dashboard__avatar" aria-label="Profile">
+                <span>A</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dashboard Widgets Grid -->
+          <div class="dashboard__widgets">
+            <!-- To Do List -->
+            <div class="widget widget--todo">
+              <div class="widget__header">
+                <h4 class="widget__title">To Do List</h4>
+                <span class="widget__action">+ Add</span>
+              </div>
+              <div class="widget__list">
+                <label class="widget__todo-item">
+                  <input type="checkbox"><span>Design system review</span>
+                </label>
+                <label class="widget__todo-item">
+                  <input type="checkbox"><span>Update API docs</span>
+                </label>
+                <label class="widget__todo-item">
+                  <input type="checkbox" checked><span><s>Team standup notes</s></span>
+                </label>
+                <label class="widget__todo-item">
+                  <input type="checkbox"><span>Q2 roadmap planning</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Time Tracker -->
+            <div class="widget widget--timer">
+              <div class="widget__header">
+                <h4 class="widget__title">Time Tracker</h4>
+                <span class="widget__time">02:34:15</span>
+              </div>
+              <div class="widget__timer-bar">
+                <div class="widget__timer-progress" style="width: 65%;"></div>
+              </div>
+              <div class="widget__timer-labels">
+                <span>Project Alpha</span>
+                <span>65%</span>
+              </div>
+              <div class="widget__timer-actions">
+                <button class="widget__timer-btn" aria-label="Pause timer">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                </button>
+                <button class="widget__timer-btn widget__timer-btn--primary" aria-label="Stop timer">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="2"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Activity Chart -->
+            <div class="widget widget--chart">
+              <div class="widget__header">
+                <h4 class="widget__title">Activity</h4>
+                <span class="widget__period">This Week</span>
+              </div>
+              <div class="widget__chart">
+                <div class="chart__bar" style="height: 40%;" data-day="Mon"></div>
+                <div class="chart__bar" style="height: 65%;" data-day="Tue"></div>
+                <div class="chart__bar" style="height: 45%;" data-day="Wed"></div>
+                <div class="chart__bar" style="height: 80%;" data-day="Thu"></div>
+                <div class="chart__bar" style="height: 55%;" data-day="Fri"></div>
+                <div class="chart__bar" style="height: 30%;" data-day="Sat"></div>
+                <div class="chart__bar chart__bar--today" style="height: 70%;" data-day="Sun"></div>
+              </div>
+            </div>
+
+            <!-- Assigned Tasks -->
+            <div class="widget widget--assigned">
+              <div class="widget__header">
+                <h4 class="widget__title">Assigned to Me</h4>
+                <span class="widget__action">View all</span>
+              </div>
+              <div class="widget__assigned-list">
+                <div class="widget__assigned-item">
+                  <div class="widget__assigned-avatar" style="background: #3B82F6;">JD</div>
+                  <div class="widget__assigned-info">
+                    <span class="widget__assigned-name">Homepage redesign</span>
+                    <span class="widget__assigned-date">Due Apr 15</span>
+                  </div>
+                  <span class="widget__assigned-priority widget__assigned-priority--high">High</span>
+                </div>
+                <div class="widget__assigned-item">
+                  <div class="widget__assigned-avatar" style="background: #8B5CF6;">SK</div>
+                  <div class="widget__assigned-info">
+                    <span class="widget__assigned-name">User onboarding flow</span>
+                    <span class="widget__assigned-date">Due Apr 18</span>
+                  </div>
+                  <span class="widget__assigned-priority widget__assigned-priority--med">Med</span>
+                </div>
+                <div class="widget__assigned-item">
+                  <div class="widget__assigned-avatar" style="background: #10B981;">LM</div>
+                  <div class="widget__assigned-info">
+                    <span class="widget__assigned-name">API integration</span>
+                    <span class="widget__assigned-date">Due Apr 20</span>
+                  </div>
+                  <span class="widget__assigned-priority widget__assigned-priority--low">Low</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Team Members -->
+            <div class="widget widget--team">
+              <div class="widget__header">
+                <h4 class="widget__title">Team</h4>
+                <span class="widget__action">+ Invite</span>
+              </div>
+              <div class="widget__team-list">
+                <div class="widget__team-member">
+                  <div class="widget__team-avatar" style="background: #3B82F6; background-image: linear-gradient(135deg, #3B82F6, #60A5FA);">A</div>
+                  <div class="widget__team-info">
+                    <span>Noor Fatima</span>
+                    <span>Online</span>
+                  </div>
+                  <span class="widget__team-status"></span>
+                </div>
+                <div class="widget__team-member">
+                  <div class="widget__team-avatar" style="background: #8B5CF6; background-image: linear-gradient(135deg, #8B5CF6, #A78BFA);">J</div>
+                  <div class="widget__team-info">
+                    <span>James</span>
+                    <span>In a meeting</span>
+                  </div>
+                  <span class="widget__team-status widget__team-status--away"></span>
+                </div>
+                <div class="widget__team-member">
+                  <div class="widget__team-avatar" style="background: #10B981; background-image: linear-gradient(135deg, #10B981, #34D399);">S</div>
+                  <div class="widget__team-info">
+                    <span>Sarah</span>
+                    <span>Away</span>
+                  </div>
+                  <span class="widget__team-status widget__team-status--busy"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Reminder Widget -->
+            <div class="widget widget--reminder-card">
+              <div class="widget__header">
+                <h4 class="widget__title">Upcoming</h4>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div class="widget__reminder-item">
+                <div class="widget__reminder-time">10:00 AM</div>
+                <div class="widget__reminder-dot"></div>
+                <div class="widget__reminder-info">
+                  <span>Daily standup</span>
+                  <span>Engineering team</span>
+                </div>
+              </div>
+              <div class="widget__reminder-item">
+                <div class="widget__reminder-time">2:00 PM</div>
+                <div class="widget__reminder-dot widget__reminder-dot--orange"></div>
+                <div class="widget__reminder-info">
+                  <span>Design review</span>
+                  <span>Product team</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- CTA SECTION                                                  -->
+  <!-- ============================================================ -->
+  <section class="cta" aria-label="Call to action">
+    <div class="container">
+      <div class="cta__card reveal">
+        <div class="cta__content">
+          <span class="badge badge--white">Get Started</span>
+          <h2 class="cta__title">Ready to transform your workflow?</h2>
+          <p class="cta__subtitle">Join thousands of teams already using ChronoTask to streamline their projects.</p>
+          <div class="cta__actions">
+            <a href="#" class="btn btn--white btn--lg btn--ripple">Start Free Trial</a>
+            <a href="#" class="btn btn--ghost btn--lg btn--ghost-white">Talk to Sales</a>
+          </div>
+          <div class="cta__footnote">No credit card required · Free 14-day trial</div>
+        </div>
+        <div class="cta__orb" aria-hidden="true"></div>
+        <div class="cta__orb cta__orb--2" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- FOOTER                                                       -->
+  <!-- ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="8" fill="url(#footerLogo)"/>
+              <path d="M16 8v8l6 3" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="16" cy="16" r="8" stroke="white" stroke-width="2"/>
+              <defs>
+                <linearGradient id="footerLogo" x1="0" y1="0" x2="32" y2="32">
+                  <stop stop-color="#3B82F6"/><stop offset="1" stop-color="#60A5FA"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span>ChronoTask</span>
+          </div>
+          <p class="footer__desc">The modern platform for teams to plan, track, and deliver outstanding work.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 4.01c-1 .49-1.98.689-3 .99-1.121-1.265-2.783-1.335-4.379-.737-1.596.598-2.621 2.187-2.621 3.977v1.18c-3.555.221-6.599-1.39-9-4.22 0 0-5 10.79 4 15.66-2.164 1.49-4.458 2.588-7 3 2.012 1.043 4.156 1.603 6.41 1.603 8.2 0 12.59-6.553 12.59-12.59 0-.19-.004-.38-.012-.569.914-.675 1.652-1.517 2.012-2.511z"/></svg></a>
+            <a href="#" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Product</h4>
+          <ul class="footer__links">
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Resources</h4>
+          <ul class="footer__links">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Legal</h4>
+          <ul class="footer__links">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 ChronoTask. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================ -->
+  <!-- MOBILE OVERLAY                                               -->
+  <!-- ============================================================ -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <!-- ============================================================ -->
+  <!-- TOAST NOTIFICATION                                           -->
+  <!-- ============================================================ -->
+  <div class="toast" id="toast" role="alert" aria-live="polite" aria-hidden="true">
+    <div class="toast__icon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+        <polyline points="22 4 12 14.01 9 11.01"/>
+      </svg>
+    </div>
+    <span class="toast__message" id="toastMessage"></span>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- DEMO MODAL                                                   -->
+  <!-- ============================================================ -->
+  <div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modalClose" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <div class="modal__icon">
+        <svg width="40" height="40" viewBox="0 0 48 48" fill="none">
+          <rect width="48" height="48" rx="12" fill="url(#modalIconGrad)"/>
+          <path d="M24 12v24M12 24h24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="modalIconGrad" x1="0" y1="0" x2="48" y2="48">
+              <stop stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <h3 class="modal__title" id="modalTitle">Get a Free Demo</h3>
+      <p class="modal__desc">See how ChronoTask can transform your team's workflow.</p>
+      <form class="modal__form" id="demoForm">
+        <div class="modal__field">
+          <label for="demoName">Full name</label>
+          <input type="text" id="demoName" placeholder="Noor Fatima" required>
+        </div>
+        <div class="modal__field">
+          <label for="demoEmail">Work email</label>
+          <input type="email" id="demoEmail" placeholder="amanda@company.com" required>
+        </div>
+        <div class="modal__field">
+          <label for="demoCompany">Company</label>
+          <input type="text" id="demoCompany" placeholder="Acme Inc." required>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg modal__submit">Request Demo</button>
+      </form>
+      <p class="modal__footnote">No strings attached. Free 14-day trial.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- JAVASCRIPT                                                   -->
+  <!-- ============================================================ -->
+  <script src="js/script.js"></script>
+</body>
+</html>
